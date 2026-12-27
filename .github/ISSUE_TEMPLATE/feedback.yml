@@ -1,0 +1,47 @@
+name: Give feedback on a drill
+description: Tell us where the exercise worked or got in your way.
+title: "[Lab feedback] Review exercise"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This issue is public. Do not include names, contact details, private code, repository links, customer data or secrets. You can close it to withdraw. No request for contact is implied.
+  - type: dropdown
+    id: exercise
+    attributes:
+      label: Exercise
+      options:
+        - Seat limit
+        - Delivery retry
+        - Both
+    validations:
+      required: true
+  - type: dropdown
+    id: objective
+    attributes:
+      label: Experience
+      options:
+        - I found the missing case
+        - I needed the explanation
+        - I could not run the example
+        - The explanation needs work
+    validations:
+      required: true
+  - type: dropdown
+    id: discovery
+    attributes:
+      label: Where did you find the lab?
+      options:
+        - GitHub
+        - Search
+        - Social
+        - Community
+        - Colleague
+        - Other or unknown
+  - type: checkboxes
+    id: scope
+    attributes:
+      label: Public issue
+      options:
+        - label: I understand this feedback will be public.
+          required: true

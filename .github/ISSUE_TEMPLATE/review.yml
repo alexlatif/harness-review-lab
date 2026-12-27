@@ -1,0 +1,46 @@
+name: Request a guided review
+description: Ask for a public walkthrough of a review problem.
+title: "[Guided review] Team walkthrough"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This issue is public. Do not include names, contact details, private code, repository links, customer data or secrets. You can close it to withdraw. This is not a beta invite or mailing list signup.
+  - type: dropdown
+    id: exercise
+    attributes:
+      label: Exercise
+      options:
+        - Seat limit
+        - Delivery retry
+        - Both
+    validations:
+      required: true
+  - type: dropdown
+    id: objective
+    attributes:
+      label: Review objective
+      options:
+        - Find a missing test
+        - Review a generated change
+        - Discuss a team review practice
+    validations:
+      required: true
+  - type: dropdown
+    id: discovery
+    attributes:
+      label: Where did you find the lab?
+      options:
+        - GitHub
+        - Search
+        - Social
+        - Community
+        - Colleague
+        - Other or unknown
+  - type: checkboxes
+    id: scope
+    attributes:
+      label: Public issue
+      options:
+        - label: I request a guided review and welcome a reply in this public issue only.
+          required: true
